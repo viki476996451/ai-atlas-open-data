@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Atlas Open Data — Free AI Tools, Deals & News Datasets</title>
+<meta name="description" content="Free open datasets of 656 AI tools, 165 free-tier deals and 150 AI news items, published by AI Atlas (aitujian.cn). No sign-up, CC BY 4.0.">
+<style>
+  :root { color-scheme: light dark; --fg:#1a1a1a; --mut:#555; --line:#e2e2e2; --accent:#0b62d0; }
+  @media (prefers-color-scheme: dark){ :root{ --fg:#eee; --mut:#aaa; --line:#333; --accent:#6ab0ff; } }
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:transparent;max-width:820px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:2rem;line-height:1.25;margin:0 0 8px}
+  h2{font-size:1.25rem;margin:40px 0 12px}
+  .lead{font-size:1.05rem;color:var(--mut);margin:0 0 28px}
+  table{border-collapse:collapse;width:100%;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:rgba(127,127,127,.08)}
+  a{color:var(--accent)}
+  code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em}
+  pre{background:rgba(127,127,127,.08);padding:14px 16px;border-radius:8px;overflow:auto}
+  .sites{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0;margin:0}
+  .sites li{margin:0}
+  .badge{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin-right:6px;color:var(--mut)}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:.9rem;color:var(--mut)}
+</style>
+</head>
+<body>
+
+<h1>AI Atlas Open Data</h1>
+<p class="lead">Free, open datasets of AI tools, AI free-tier deals and AI news — published by
+<a href="https://aitujian.cn/">AI Atlas (AI图鉴)</a>. No sign-up, no API key, no paywall. CC BY 4.0.</p>
+
+<p>
+<span class="badge">656 AI tools</span>
+<span class="badge">165 free deals</span>
+<span class="badge">150 news items</span>
+<span class="badge">hourly refreshed</span>
+</p>
+
+<h2>Datasets</h2>
+<table>
+  <tr><th>File</th><th>Records</th><th>Contents</th><th>Source</th></tr>
+  <tr><td><a href="dataset/tools.json">tools.json</a></td><td>656</td><td>AI tools: name, category, zh/en description, tags, URL, pricing, region</td><td><a href="https://aitujian.cn/">aitujian.cn</a></td></tr>
+  <tr><td><a href="dataset/deals.json">deals.json</a></td><td>165</td><td>Free AI quotas & limited-time deals: validity, eligibility, source</td><td><a href="https://aispoils.com/">aispoils.com</a></td></tr>
+  <tr><td><a href="dataset/news.json">news.json</a></td><td>150</td><td>AI news headlines (zh/en), source tag, URL, date</td><td><a href="https://aitujian.cn/news.html">aitujian.cn/news</a></td></tr>
+</table>
+
+<h2>Our sites</h2>
+<ul class="sites">
+  <li><a href="https://aitujian.cn/">AI图鉴 · AI Atlas</a> — AI tools & daily news</li>
+  <li><a href="https://aigembox.com/">AI宝库 · AI Gem Box</a> — curated AI toolbox</li>
+  <li><a href="https://aispoils.com/">AI免费资源 · AI Spoils</a> — free quotas & deals</li>
+  <li><a href="https://aifreehubs.com/">AI免费大全 · AI Free Hubs</a> — free tools collection</li>
+</ul>
+
+<h2>Usage</h2>
+<pre>import json
+data = json.load(open("dataset/tools.json", encoding="utf-8"))
+for tool in data["items"]:
+    print(tool["name"], tool["url"])</pre>
+
+<h2>Citation</h2>
+<p>If you use these datasets, please credit <a href="https://aitujian.cn/">AI Atlas (aitujian.cn)</a> and link back to the source site.</p>
+<pre>AI Atlas Open Data (2026). https://aitujian.cn/</pre>
+
+<footer>
+  Published by <a href="https://aitujian.cn/">AI Atlas</a> ·
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+  <a href="https://github.com/viki476996451/ai-atlas-open-data">Source repository</a>
+</footer>
+
+</body>
+</html>
